@@ -8,7 +8,7 @@
 <ul>
 <li>No account, no sign-up, no email, real name, contacts, photos or precise location.</li>
 <li>Your progress is saved on your phone only.</li>
-<li>The rankings are optional. Nothing is sent to our rankings server until you tap <b>Join</b>, and you can delete it any time.</li>
+<li>The rankings are optional. No player ID, name or score is stored on our rankings server until you tap <b>Join</b>, and you can delete it any time. Before that, the rankings screen only asks the server where your current score would place, and nothing about you is kept.</li>
 <li>The game shows ads from Google AdMob. Ads are personalised only if you allow tracking when iOS asks.</li>
 <li>We don't sell your data, and we don't use analytics services.</li>
 </ul>
@@ -17,7 +17,7 @@
 <table>
 <tr><th>Data</th><th>When</th><th>Why</th><th>Who receives it</th></tr>
 <tr><td>Game progress (levels, stars, coins, boosters, settings)</td><td>Always</td><td>To save your game</td><td>No one. It stays on your phone. A backup code is only made when you ask for one, and you choose where to keep it.</td></tr>
-<tr><td>Random player ID, the two-word name you pick (like "Jolly Waffle"), your points, levels, stars and weekly points</td><td>Only after you tap <b>Join</b></td><td>To show you on the weekly and all-time rankings, which anyone can see</td><td>Our leaderboard server, run on Supabase</td></tr>
+<tr><td>Random player ID, the two-word name you pick (like "Jolly Waffle"), your points, levels, stars and weekly points, plus your IP address and technical request data in the server's logs</td><td>Only after you tap <b>Join</b></td><td>To show you on the weekly and all-time rankings, which anyone can see</td><td>Our leaderboard server, run on Supabase</td></tr>
 <tr><td>Device and ad data: advertising identifier (only if you allow tracking), IP address and the general region it reveals, device type, ad views and taps, crash and performance data of the ad software</td><td>From level 5, when ads are shown</td><td>To show ads, measure them, limit how often you see them, and prevent fraud</td><td>Google AdMob</td></tr>
 </table>
 
@@ -39,12 +39,12 @@
 <h2>4. How long we keep data, and deletion</h2>
 <ul>
 <li><b>On your phone:</b> until you delete the app or use <b>Settings → Reset progress</b>.</li>
-<li><b>Rankings:</b> while you're in the rankings. "Leave the rankings" and "Reset progress" delete it immediately. If you delete the app without doing that, email us and we'll delete it. Rankings of players who stopped playing may be removed after 12 months.</li>
+<li><b>Rankings:</b> while you're in the rankings. "Leave the rankings" and "Reset progress" delete it immediately (if you're offline, "Reset progress" deletes it as soon as you're back online). If you delete the app without doing that, email us and we'll delete it. Rankings of players who stopped playing may be removed after 12 months.</li>
 <li><b>Ad data:</b> kept by Google under Google's policy. You can reset your advertising identifier or turn off tracking in iPhone Settings.</li>
 </ul>
 
 <h2>5. Children</h2>
-<p>Pantry Pop is a puzzle game rated for teens and adults. It is not directed to children under 13, and we don't knowingly collect personal information from them. Ads are limited to content suitable for general audiences. If you believe a child has joined the rankings, email us and we'll delete the data.</p>
+<p>Pantry Pop is a puzzle game for a general audience. It is not made mainly for children and is not in the App Store's Kids Category, and we don't knowingly collect personal information from children under 13. Ads are limited to content suitable for general audiences. If you believe a child has joined the rankings, email us and we'll delete the data.</p>
 
 <h2>6. Security</h2>
 <p>All connections use encryption (HTTPS). The rankings database only accepts scores through checks that reject impossible values, and no one can change another player's scores.</p>
